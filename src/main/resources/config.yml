@@ -1,0 +1,27 @@
+mysql:
+  host: localhost
+  port: 3306
+  database: treasurehunt
+  username: root
+  password: ""
+  jdbc-url: ""
+  pool-size: 5
+
+pool:
+  maximum-pool-size: 5
+  minimum-idle: 0
+  connection-timeout-ms: 30000
+
+messages:
+  no-permission: "&cYou do not have permission."
+  treasure-created: "&aTreasure &e{id}&a saved at &e{world} {x},{y},{z}&a."
+  treasure-deleted: "&aTreasure &e{id}&a removed."
+  treasure-not-found: "&cNo treasure with id &e{id}&c."
+  not-looking-at-block: "&cRight-click a solid block."
+  already-in-create-mode: "&cYou already have a pending treasure create. Finish or relog."
+  treasure-found: "&6You found a treasure!"
+  already-found: "&7You already claimed this treasure."
+  not-a-treasure: "&7Nothing special here."
+  claim-error: "&cCould not verify treasure. Try again."
+  duplicate-id: "&cThat treasure id already exists."
+  gui-title: "&8Treasures"

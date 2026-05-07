@@ -1,0 +1,16 @@
+name: TreasureHunt
+main: com.treasurehunt.TreasureHuntPlugin
+version: ${version}
+api-version: '1.21'
+description: Custom treasures that run console commands once per player; MySQL-backed for networks.
+
+commands:
+  treasure:
+    description: Treasure Hunt administration
+    usage: /treasure <create|delete|completed|list|gui> [args]
+    permission: treasurehunt.admin
+
+permissions:
+  treasurehunt.admin:
+    description: Create, delete, list treasures and open management GUI
+    default: op
